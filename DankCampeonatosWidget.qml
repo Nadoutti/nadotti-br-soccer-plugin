@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -45,7 +46,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "sports_soccer"
                 size: Theme.iconSize - 6
                 color: root.nextGame?.live ? Theme.primary : Theme.surfaceVariantText
@@ -66,7 +67,7 @@ PluginComponent {
         Column {
             spacing: 2
 
-            DankIcon {
+            DIcon {
                 name: "sports_soccer"
                 size: Theme.iconSize - 6
                 color: root.nextGame?.live ? Theme.primary : Theme.surfaceVariantText
@@ -86,7 +87,7 @@ PluginComponent {
             showCloseButton: true
 
             headerActions: Component {
-                DankActionButton {
+                DActionButton {
                     iconName: "refresh"
                     tooltipText: "Atualizar"
                     onClicked: CampeonatosService.refresh()
@@ -118,7 +119,7 @@ PluginComponent {
                             width: parent.width
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "sports_soccer"
                                 size: 14
                                 color: Theme.primary
@@ -156,7 +157,7 @@ PluginComponent {
                                     }
                                     spacing: Theme.spacingS
 
-                                    DankIcon {
+                                    DIcon {
                                         name: modelData.live ? "radio_button_checked" : "schedule"
                                         size: 14
                                         color: modelData.live ? Theme.primary : Theme.surfaceVariantText

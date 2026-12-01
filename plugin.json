@@ -9,7 +9,7 @@
     "type": "widget",
     "component": "./DankCampeonatosWidget.qml",
     "settings": "./DankCampeonatosSettings.qml",
-    "requires_dms": ">=1.4.0",
+    "requires_dms": ">=2.0.0",
     "requires": ["curl"],
     "permissions": ["settings_read", "settings_write", "process"]
 }
